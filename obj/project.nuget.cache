@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "dgSpecHash": "ehiiqHVq1EQ=",
+  "success": true,
+  "projectFilePath": "/Users/marie/RiderProjects/sqlit_ORM/sqlit_ORM/sqlit_ORM.csproj",
+  "expectedPackageFiles": [
+    "/Users/marie/.nuget/packages/microsoft.net.illink.tasks/10.0.3/microsoft.net.illink.tasks.10.0.3.nupkg.sha512",
+    "/Users/marie/.nuget/packages/sqlite-net-pcl/1.10.196-beta/sqlite-net-pcl.1.10.196-beta.nupkg.sha512",
+    "/Users/marie/.nuget/packages/sqlitepclraw.bundle_green/2.1.2/sqlitepclraw.bundle_green.2.1.2.nupkg.sha512",
+    "/Users/marie/.nuget/packages/sqlitepclraw.core/2.1.2/sqlitepclraw.core.2.1.2.nupkg.sha512",
+    "/Users/marie/.nuget/packages/sqlitepclraw.lib.e_sqlite3/2.1.2/sqlitepclraw.lib.e_sqlite3.2.1.2.nupkg.sha512",
+    "/Users/marie/.nuget/packages/sqlitepclraw.provider.e_sqlite3/2.1.2/sqlitepclraw.provider.e_sqlite3.2.1.2.nupkg.sha512",
+    "/Users/marie/.nuget/packages/microsoft.netcore.app.ref/10.0.9/microsoft.netcore.app.ref.10.0.9.nupkg.sha512",
+    "/Users/marie/.nuget/packages/microsoft.netcore.app.runtime.osx-arm64/10.0.3/microsoft.netcore.app.runtime.osx-arm64.10.0.3.nupkg.sha512",
+    "/Users/marie/.nuget/packages/microsoft.aspnetcore.app.runtime.osx-arm64/10.0.3/microsoft.aspnetcore.app.runtime.osx-arm64.10.0.3.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "Package 'SQLitePCLRaw.lib.e_sqlite3' 2.1.2 has a known high severity vulnerability, https://github.com/advisories/GHSA-2m69-gcr7-jv3q",
+      "projectPath": "/Users/marie/RiderProjects/sqlit_ORM/sqlit_ORM/sqlit_ORM.csproj",
+      "warningLevel": 1,
+      "filePath": "/Users/marie/RiderProjects/sqlit_ORM/sqlit_ORM/sqlit_ORM.csproj",
+      "libraryId": "SQLitePCLRaw.lib.e_sqlite3",
+      "targetGraphs": [
+        "net10.0-macos26.5",
+        "net10.0-macos26.5/osx-arm64"
+      ]
+    }
+  ]
+}
